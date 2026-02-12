@@ -1,0 +1,10 @@
+{
+  "tharunhosakota@gmail.com": {
+    "user_id": "user_001",
+    "email": "tharunhosakota@gmail.com",
+    "name": "Tharun",
+    "role": "user",
+    "hashed_password": "$2b$12$MAtM2IEiUq4.NaKY.c1VUOf5pbfoOVc.0UMnrjbYaesrgHN7VKkKi",
+    "created_at": "2026-02-12T11:27:43.866840"
+  }
+}

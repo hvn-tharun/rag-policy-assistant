@@ -1,0 +1,23 @@
+# Core RAG Dependencies
+faiss-cpu==1.8.0
+langchain-text-splitters==0.0.1
+pypdf==3.17.4
+openai>=1.30.0
+python-dotenv==1.0.0
+numpy==1.26.4
+torch==2.2.0
+transformers==4.57.6
+
+# REST API Framework
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.6.0
+python-multipart==0.0.9
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+bcrypt==4.1.2
+passlib==1.7.4
+
+# Tokenization (use newer version with pre-built wheels)
+sentencepiece>=0.2.0
